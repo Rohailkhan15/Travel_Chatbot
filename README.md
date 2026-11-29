@@ -9,7 +9,7 @@ This is a learning and portfolio build. The full plan is in [`travel-bot-v1-plan
 | Phase | What | State |
 |---|---|---|
 | 0 | Project setup: env validation, logger, retry, mutex, `/health` | done |
-| 1 | External accounts and credentials (manual) | waiting on owner |
+| 1 | External accounts and credentials (manual) | waiting on owner — see [docs/SETUP.md](docs/SETUP.md) |
 | 2+ | Sheets, webhook, booking logic, LLM, reminders... | not started |
 
 ## Run it locally
@@ -18,7 +18,7 @@ Requires Node.js 22.9 or newer.
 
 ```bash
 npm install
-cp .env.example .env   # then fill in the values (see Phase 1 of the plan)
+cp .env.example .env   # then fill in the values: docs/SETUP.md walks through every one
 npm start              # or: npm run dev (restarts on file changes)
 npm test
 ```
