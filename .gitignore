@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# output
+coverage/
+logs/
+*.log
+.DS_Store
