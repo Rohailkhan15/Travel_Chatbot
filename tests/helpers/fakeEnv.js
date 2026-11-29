@@ -1,0 +1,36 @@
+// @ts-check
+/** A complete, obviously fake environment for tests. No real credentials. */
+export function fakeEnv(overrides = {}) {
+  return {
+    NODE_ENV: 'test',
+    PORT: '0',
+    LOG_LEVEL: 'silent',
+    TIMEZONE: 'Asia/Karachi',
+    AGENCY_NAME: 'Safar Express',
+    WHATSAPP_GRAPH_API_VERSION: 'v99.0',
+    WHATSAPP_PHONE_NUMBER_ID: 'fake-phone-number-id',
+    WHATSAPP_ACCESS_TOKEN: 'fake-access-token-SECRET',
+    WHATSAPP_APP_SECRET: 'fake-app-secret-SECRET',
+    WHATSAPP_VERIFY_TOKEN: 'fake-verify-token-0123456789',
+    WHATSAPP_REMINDER_TEMPLATE_NAME: 'trip_reminder',
+    WHATSAPP_REMINDER_TEMPLATE_LANG: 'en',
+    GOOGLE_SHEET_ID: 'fake-sheet-id',
+    GOOGLE_SERVICE_ACCOUNT_JSON_BASE64: 'ZmFrZQ==',
+    GEMINI_API_KEY: 'fake-gemini-key-SECRET',
+    GEMINI_MODEL: 'fake-gemini-model',
+    GROQ_API_KEY: 'fake-groq-key-SECRET',
+    GROQ_MODEL: 'fake-groq-model',
+    NOTIFIER: 'telegram',
+    TELEGRAM_BOT_TOKEN: 'fake-telegram-token-SECRET',
+    TELEGRAM_CHAT_ID: '-100123',
+    REMINDER_MINUTES_BEFORE: '90',
+    RATE_LIMIT_PER_MINUTE: '20',
+    MAX_SEATS_PER_BOOKING: '4',
+    MAX_ACTIVE_RESERVATIONS_PER_PHONE: '4',
+    MAX_AUDIO_SECONDS: '60',
+    MAX_AUDIO_BYTES: '16777216',
+    HANDOFF_AUTO_RESUME_HOURS: '12',
+    LLM_MAX_TOOL_ITERATIONS: '6',
+    ...overrides,
+  };
+}
